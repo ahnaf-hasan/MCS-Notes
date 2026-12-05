@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-<b>Learn • Practice • Explore • Secure</b>
+<b>Learn • Practice • Explore • Secure • Build</b>
 </p>
 
 ---
