@@ -38,6 +38,7 @@ It is designed for students, beginners, and cybersecurity enthusiasts who want t
 | 09 | Enterprise Security Architecture Design and Management |
 | 10 | Advanced Reverse Engineering |
 | 11 | Social, Economic and Regulatory Aspects of Cyber Security |
+| 12 | Cryptography, Big Data Analytics and AI Security
 
 ---
 
